@@ -1,0 +1,62 @@
+{
+ "resnet50_conv": {
+  "space_size": 906992640,
+  "optimum": {
+   "edp": 38308221.67375255,
+   "energy": 296.9077200656664,
+   "latency": 129024.0,
+   "area": 1.82528,
+   "t1": [
+    2,
+    4,
+    1
+   ],
+   "t2": [
+    28,
+    32,
+    1152
+   ],
+   "order": "MNK",
+   "pe": "32x32",
+   "bl1": 64,
+   "bl2": 256
+  },
+  "sample_stats_pct": {
+   "valid": 25.262,
+   "RF_OVERFLOW": 56.57,
+   "SRAM_OVERFLOW": 23.636,
+   "PE_EXCEEDED": 16.692,
+   "AREA_EXCEEDED": 18.876
+  }
+ },
+ "bert_ffn": {
+  "space_size": 1905314400,
+  "optimum": {
+   "edp": 3283535116.248453,
+   "energy": 2783.487206563698,
+   "latency": 1179648.0,
+   "area": 3.5916799999999998,
+   "t1": [
+    4,
+    3,
+    1
+   ],
+   "t2": [
+    128,
+    32,
+    768
+   ],
+   "order": "MNK",
+   "pe": "32x32",
+   "bl1": 64,
+   "bl2": 1024
+  },
+  "sample_stats_pct": {
+   "valid": 15.518,
+   "RF_OVERFLOW": 66.052,
+   "SRAM_OVERFLOW": 47.928,
+   "PE_EXCEEDED": 16.692,
+   "AREA_EXCEEDED": 18.876
+  }
+ }
+}
